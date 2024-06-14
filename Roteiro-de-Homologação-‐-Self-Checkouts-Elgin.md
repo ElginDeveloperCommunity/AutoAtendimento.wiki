@@ -39,7 +39,7 @@ O pinpad obedece a lógica de acionamento com base na biblioteca do fabricante, 
 
 ### Exemplo completo:
 =================  
-[FontSelfCheckoutElgin_Python](https://github.com/ElginDeveloperCommunity)
+[FontSelfCheckoutElgin_Python](https://github.com/ElginDeveloperCommunity/AutoAtendimento/tree/master/Elgin/Exemplos)
 
 
 Abraço e até a próxima.
